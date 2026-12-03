@@ -19,8 +19,8 @@
 
 ## Aksi perbaikan sprint berikutnya
 
-| Aksi yang disepakati | Penanggung jawab | Target | Cara memeriksa hasil | Issue (jika ada) |
+| Aksi yang disepakati | Penanggung jawab | Target | Cara memeriksa hasil | PBI Terkait |
 | --- | --- | --- | --- | --- |
-| [Perubahan cara kerja yang akan dicoba] | [Nama] | [Tanggal atau sprint] | [Indikator yang bisa diperiksa] | [ID / tautan] |
+| [Perubahan cara kerja yang akan dicoba] | [Nama] | [Tanggal atau sprint] | [Indikator yang bisa diperiksa] | [ID PBI] |
 
 <!-- Fokus pada kejadian dan proses kerja tim. -->
