@@ -1,4 +1,4 @@
-# Sprint Retrospective — Sprint [NN]
+# Sprint Retrospective — Sprint [01]
 
 - **Tim** · [Nama tim]
 - **Tanggal** · [Tanggal]
