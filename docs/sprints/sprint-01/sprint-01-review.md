@@ -1,4 +1,4 @@
-# Sprint Review — Sprint [NN]
+# Sprint Review — Sprint [01]
 
 - **Tim** · [Nama tim]
 - **Periode sprint** · [Tanggal mulai – selesai]
