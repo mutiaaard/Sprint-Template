@@ -9,12 +9,12 @@
 
 ## Hasil yang ditinjau
 
-| PBI / Issue | Skenario atau hasil yang ditinjau | Status | Bukti |
+| PBI | Skenario atau hasil yang ditinjau | Status | Bukti |
 | --- | --- | --- | --- |
-| [ID / tautan] | [Apa yang ditunjukkan atau diperiksa] | [Done / Belum Done] | [PR, demo, atau hasil pengujian] |
+| [ID PBI] | [Apa yang ditunjukkan atau diperiksa] | [Done / Belum Done] | [PR, demo, atau hasil pengujian] |
 
 ## Masukan dan keputusan backlog
 
-| Masukan | Pemberi masukan | Keputusan | PBI / Issue tindak lanjut | Penanggung jawab |
+| Masukan | Pemberi masukan | Keputusan | PBI tindak lanjut | Penanggung jawab |
 | --- | --- | --- | --- | --- |
-| [Masukan spesifik] | [Nama/peran] | [Tambah, ubah, prioritaskan ulang, atau bahas kembali] | [ID / tautan] | [Nama] |
+| [Masukan spesifik] | [Nama/peran] | [Tambah, ubah, prioritaskan ulang, atau bahas kembali] | [ID PBI] | [Nama] |
